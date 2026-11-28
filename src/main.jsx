@@ -25,7 +25,8 @@ import { ProgressProvider } from './lib/progress.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    {/* basename = base ใน vite.config.js (บน GitHub Pages เว็บอยู่ใต้ /ชื่อ-repo/) */}
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
       <ThemeProvider>
         <ProgressProvider>
           <App />

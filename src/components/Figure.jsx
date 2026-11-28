@@ -7,7 +7,7 @@ export function Photo({ id, caption, alt }) {
   const c = credits[id]
   return (
     <figure className="figure figure-photo">
-      <img src={`/images/${id}.webp`} alt={alt ?? caption} loading="lazy" width="1280" height="860" />
+      <img src={`${import.meta.env.BASE_URL}images/${id}.webp`} alt={alt ?? caption} loading="lazy" width="1280" height="860" />
       <figcaption>
         <span>{caption}</span>
         {c && (
