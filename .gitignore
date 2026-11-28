@@ -1,0 +1,31 @@
+# Dependencies (ทั้งเว็บ docs และ sample-project)
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment / secrets (ห้าม commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code: ไฟล์ตั้งค่าส่วนตัวในเครื่อง
+.claude/settings.local.json
+
+# Impeccable: ไฟล์ชั่วคราว / screenshot ตอนรีวิว
+.impeccable/review/
+.impeccable/questions/
+.impeccable/hook.cache.json
+.impeccable/*.local.json

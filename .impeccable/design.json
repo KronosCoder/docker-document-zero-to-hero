@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T04:43:11.327Z",
+  "title": "Design System: Docker Zero to Hero",
+  "extensions": {
+    "colorMeta": {
+      "harbour-blue": {
+        "role": "primary",
+        "displayName": "Harbour Blue",
+        "cssVar": "--accent",
+        "dark": "#63b6f2",
+        "tonalRamp": [
+          "#000b24",
+          "#00264b",
+          "#054475",
+          "#1c64a2",
+          "#4287c7",
+          "#71aae2",
+          "#a0cefd",
+          "#cef3ff"
+        ],
+        "canonical": "oklch(51.6% 0.129 248)",
+        "darkDisplayName": "Lamp Blue"
+      },
+      "harbour-blue-deep": {
+        "role": "primary",
+        "displayName": "Harbour Blue Deep",
+        "cssVar": "--accent-hover",
+        "dark": "#8ccaf6",
+        "tonalRamp": [
+          "#000b24",
+          "#00264b",
+          "#054475",
+          "#1c64a2",
+          "#4287c7",
+          "#71aae2",
+          "#a0cefd",
+          "#cef3ff"
+        ]
+      },
+      "harbour-blue-soft": {
+        "role": "primary",
+        "displayName": "Harbour Blue Soft",
+        "cssVar": "--accent-soft",
+        "dark": "#11304a",
+        "tonalRamp": [
+          "#000b24",
+          "#00264b",
+          "#054475",
+          "#1c64a2",
+          "#4287c7",
+          "#71aae2",
+          "#a0cefd",
+          "#cef3ff"
+        ]
+      },
+      "harbour-blue-line": {
+        "role": "primary",
+        "displayName": "Harbour Blue Line",
+        "cssVar": "--accent-line",
+        "dark": "#24577f",
+        "tonalRamp": [
+          "#000b24",
+          "#00264b",
+          "#054475",
+          "#1c64a2",
+          "#4287c7",
+          "#71aae2",
+          "#a0cefd",
+          "#cef3ff"
+        ]
+      },
+      "on-harbour-blue": {
+        "role": "primary",
+        "displayName": "On Harbour Blue",
+        "cssVar": "--accent-ink",
+        "dark": "#04121c",
+        "tonalRamp": [
+          "#000b24",
+          "#00264b",
+          "#054475",
+          "#1c64a2",
+          "#4287c7",
+          "#71aae2",
+          "#a0cefd",
+          "#cef3ff"
+        ]
+      },
+      "sea-glass-teal": {
+        "role": "secondary",
+        "displayName": "Sea-Glass Teal",
+        "cssVar": "--teal",
+        "dark": "#55c7b8",
+        "tonalRamp": [
+          "#00100d",
+          "#002d28",
+          "#034d46",
+          "#1d6f66",
+          "#459288",
+          "#75b3aa",
+          "#a3d5cd",
+          "#d1f8f1"
+        ],
+        "canonical": "oklch(50.8% 0.084 184)"
+      },
+      "sea-glass-teal-soft": {
+        "role": "secondary",
+        "displayName": "Sea-Glass Teal Soft",
+        "cssVar": "--teal-soft",
+        "dark": "#0f302c",
+        "tonalRamp": [
+          "#00100d",
+          "#002d28",
+          "#034d46",
+          "#1d6f66",
+          "#459288",
+          "#75b3aa",
+          "#a3d5cd",
+          "#d1f8f1"
+        ]
+      },
+      "buoy-coral": {
+        "role": "tertiary",
+        "displayName": "Buoy Coral",
+        "cssVar": "--coral",
+        "dark": "#f2906f",
+        "tonalRamp": [
+          "#210000",
+          "#480c00",
+          "#722410",
+          "#9f3e25",
+          "#c56047",
+          "#e38a73",
+          "#ffb4a0",
+          "#ffdece"
+        ],
+        "canonical": "oklch(50.2% 0.146 35)"
+      },
+      "buoy-coral-soft": {
+        "role": "tertiary",
+        "displayName": "Buoy Coral Soft",
+        "cssVar": "--coral-soft",
+        "dark": "#3a1d16",
+        "tonalRamp": [
+          "#210000",
+          "#480c00",
+          "#722410",
+          "#9f3e25",
+          "#c56047",
+          "#e38a73",
+          "#ffb4a0",
+          "#ffdece"
+        ]
+      },
+      "lamp-amber": {
+        "role": "tertiary",
+        "displayName": "Lamp Amber",
+        "cssVar": "--sun",
+        "dark": "#ebb754",
+        "tonalRamp": [
+          "#180600",
+          "#381e00",
+          "#5c3900",
+          "#83570c",
+          "#a67837",
+          "#c59d68",
+          "#e5c398",
+          "#ffeac8"
+        ],
+        "canonical": "oklch(50.8% 0.108 73)"
+      },
+      "lamp-amber-soft": {
+        "role": "tertiary",
+        "displayName": "Lamp Amber Soft",
+        "cssVar": "--sun-soft",
+        "dark": "#33270f",
+        "tonalRamp": [
+          "#180600",
+          "#381e00",
+          "#5c3900",
+          "#83570c",
+          "#a67837",
+          "#c59d68",
+          "#e5c398",
+          "#ffeac8"
+        ]
+      },
+      "chart-paper": {
+        "role": "neutral",
+        "displayName": "Chart Paper",
+        "cssVar": "--bg",
+        "dark": "#0a1620",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ],
+        "darkDisplayName": "Night Harbour"
+      },
+      "chart-paper-raised": {
+        "role": "neutral",
+        "displayName": "Raised Paper",
+        "cssVar": "--bg-raised",
+        "dark": "#0f1f2b",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ]
+      },
+      "chart-paper-sunk": {
+        "role": "neutral",
+        "displayName": "Sunk Paper",
+        "cssVar": "--bg-sunk",
+        "dark": "#08121a",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ]
+      },
+      "rail-shallows": {
+        "role": "neutral",
+        "displayName": "Rail Shallows",
+        "cssVar": "--rail",
+        "dark": "#0c1a25",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ]
+      },
+      "deep-sea-ink": {
+        "role": "neutral",
+        "displayName": "Deep-Sea Ink",
+        "cssVar": "--ink",
+        "dark": "#dce8f0",
+        "tonalRamp": [
+          "#030c14",
+          "#172732",
+          "#304553",
+          "#4a6577",
+          "#6b8699",
+          "#91a9b9",
+          "#b8ccda",
+          "#e1f1fc"
+        ],
+        "canonical": "oklch(27.3% 0.046 238)"
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "cssVar": "--ink-2",
+        "dark": "#a8bccb",
+        "tonalRamp": [
+          "#030d14",
+          "#162732",
+          "#2f4554",
+          "#496578",
+          "#6a879a",
+          "#90a9ba",
+          "#b8cddb",
+          "#e1f1fd"
+        ]
+      },
+      "ink-tertiary": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary",
+        "cssVar": "--ink-3",
+        "dark": "#8199aa",
+        "tonalRamp": [
+          "#030d14",
+          "#162732",
+          "#2f4554",
+          "#496578",
+          "#6a879a",
+          "#90a9ba",
+          "#b8cddb",
+          "#e1f1fd"
+        ]
+      },
+      "contour-line": {
+        "role": "neutral",
+        "displayName": "Contour Line",
+        "cssVar": "--line",
+        "dark": "#1f3546",
+        "tonalRamp": [
+          "#070c0f",
+          "#1f262b",
+          "#3a444a",
+          "#57636b",
+          "#78848d",
+          "#9ca7ae",
+          "#c1cbd1",
+          "#e8f0f5"
+        ]
+      },
+      "contour-line-soft": {
+        "role": "neutral",
+        "displayName": "Contour Line Soft",
+        "cssVar": "--line-soft",
+        "dark": "#172a38",
+        "tonalRamp": [
+          "#070c0f",
+          "#1f262b",
+          "#3a444a",
+          "#57636b",
+          "#78848d",
+          "#9ca7ae",
+          "#c1cbd1",
+          "#e8f0f5"
+        ]
+      },
+      "whale-blue": {
+        "role": "neutral",
+        "displayName": "Whale Blue",
+        "cssVar": "--whale",
+        "dark": "#4aa3e3",
+        "tonalRamp": [
+          "#000b24",
+          "#00274a",
+          "#004574",
+          "#0e66a0",
+          "#3b88c5",
+          "#6dabe1",
+          "#9dcffc",
+          "#ccf4ff"
+        ],
+        "note": "Mascot illustration only; --whale-shade #1f6aa5 (dark #2b7fbd)."
+      },
+      "whale-belly": {
+        "role": "neutral",
+        "displayName": "Whale Belly",
+        "cssVar": "--whale-belly",
+        "dark": "#cfe6f7",
+        "tonalRamp": [
+          "#000b24",
+          "#00274a",
+          "#004574",
+          "#0e66a0",
+          "#3b88c5",
+          "#6dabe1",
+          "#9dcffc",
+          "#ccf4ff"
+        ]
+      },
+      "code-ground": {
+        "role": "neutral",
+        "displayName": "Code Ground",
+        "cssVar": "--code-bg",
+        "dark": "#071119",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ]
+      },
+      "code-head": {
+        "role": "neutral",
+        "displayName": "Code Head",
+        "cssVar": "--code-head",
+        "dark": "#0d1c27",
+        "tonalRamp": [
+          "#090c0d",
+          "#232627",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacc",
+          "#ebeff1"
+        ]
+      },
+      "code-ink": {
+        "role": "neutral",
+        "displayName": "Code Ink",
+        "cssVar": "--code-ink",
+        "dark": "#d3e3ee",
+        "tonalRamp": [
+          "#030c14",
+          "#172732",
+          "#304553",
+          "#4a6577",
+          "#6b8699",
+          "#91a9b9",
+          "#b8ccda",
+          "#e1f1fc"
+        ]
+      }
+    },
+    "syntaxTokens": {
+      "light": {
+        "comment": "#4f6676",
+        "keyword": "#1a5fa3",
+        "string": "#11735f",
+        "number": "#a34a1e",
+        "function": "#7a3ea8",
+        "punctuation": "#46606f",
+        "property": "#8a5a00"
+      },
+      "dark": {
+        "comment": "#6f8a9c",
+        "keyword": "#6cbcf5",
+        "string": "#7fd6b5",
+        "number": "#f3a37f",
+        "function": "#c7a2f0",
+        "punctuation": "#93a9b8",
+        "property": "#ebc06e"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero title only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Module title beside the number tile."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Prose h2, home section heads, quiz head."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Prose h3, port heads, step and callout titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "One-line module summary in secondary ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Thai prose in a 70ch measure; tall line-height for vowel marks."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rail links, breadcrumbs, meta row, captions, part names."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Every number: module tile, stop numbers, progress count, table cells. Tabular figures."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Code, file trees and filenames only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 1px 2px rgb(14 42 59 / 0.06), 0 2px 8px rgb(14 42 59 / 0.05)",
+        "dark": "0 1px 2px rgb(0 0 0 / 0.35), 0 2px 8px rgb(0 0 0 / 0.25)",
+        "purpose": "Active rail stop, hovered home chart row, theme knob."
+      },
+      {
+        "name": "drawer",
+        "value": "0 4px 12px rgb(14 42 59 / 0.08), 0 12px 32px rgb(14 42 59 / 0.08)",
+        "dark": "0 4px 12px rgb(0 0 0 / 0.35), 0 12px 32px rgb(0 0 0 / 0.35)",
+        "purpose": "Open mobile rail."
+      },
+      {
+        "name": "accent-glow",
+        "value": "0 4px 14px color-mix(in oklab, var(--accent) 30%, transparent)",
+        "purpose": "Primary button; the module tile uses 0 6px 16px at 28%."
+      },
+      {
+        "name": "stop-halo",
+        "value": "0 0 0 4px color-mix(in oklab, var(--accent) 22%, transparent)",
+        "purpose": "Current stop dot; teal at 25% when that stop is done; 5px on the home chart."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Route draw, stop fill, drawer slide, theme knob, pager nudge."
+      },
+      {
+        "name": "route-draw",
+        "value": "transform 0.7s var(--ease-out) 0.15s",
+        "purpose": "Teal segment drawing downward (scaleY from top) on completion."
+      },
+      {
+        "name": "stop-fill",
+        "value": "0.35s var(--ease-out)",
+        "purpose": "Stop dot background and border fill."
+      },
+      {
+        "name": "voyage-fill",
+        "value": "width 0.8s var(--ease-out)",
+        "purpose": "Rail progress bar."
+      },
+      {
+        "name": "hover",
+        "value": "0.15s-0.2s ease",
+        "purpose": "Colour and border hovers."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all durations 0.01ms",
+        "purpose": "prefers-reduced-motion disables animations and transitions."
+      }
+    ],
+    "ornaments": [
+      {
+        "name": "contour-rule",
+        "value": "mask: 24x10 SVG tile, path 'M0 5 Q6 0 12 5 T24 5', repeat-x; 10px tall",
+        "purpose": "Section divider: 120px harbour blue (2px stroke) on the module header base; full-width blue-line (1.5px stroke) above the quiz."
+      },
+      {
+        "name": "course-line",
+        "value": "2px repeating-linear-gradient(180deg, var(--line) 0 4px, transparent 4px 8px)",
+        "purpose": "Dashed route between stops and step connectors; the home chart uses var(--accent-line) at 5px/10px."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "960px"
+      },
+      {
+        "name": "rail-drawer",
+        "value": "1023px"
+      },
+      {
+        "name": "toc",
+        "value": "1279px"
+      }
+    ],
+    "layout": {
+      "railWidth": "296px",
+      "tocWidth": "220px",
+      "topbarHeight": "60px",
+      "measure": "70ch",
+      "homeMax": "1120px",
+      "columnGap": "64px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pill call to action, e.g. continue to the next module.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">เรียนต่อ: บทที่ 04 <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid transparent;font-family:var(--font-body,'Anuphan',system-ui,sans-serif);font-weight:500;font-size:15.5px;text-decoration:none;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .2s cubic-bezier(.16,1,.3,1)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid var(--accent,#1a6bae);outline-offset:2px}.ds-btn-primary{background:var(--accent,#1a6bae);color:var(--accent-ink,#fff);box-shadow:0 4px 14px color-mix(in oklab,var(--accent,#1a6bae) 30%,transparent)}.ds-btn-primary:hover{background:var(--accent-hover,#155a94)}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary pill beside the primary.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Cheatsheet</a>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line,#cfdee8);background:transparent;color:var(--ink-2,#355366);font-family:var(--font-body,'Anuphan',system-ui,sans-serif);font-weight:500;font-size:15.5px;text-decoration:none;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease}.ds-btn-ghost:hover{border-color:var(--accent-line,#a9cbe6);color:var(--ink,#0e2a3b);background:var(--bg-raised,#fff)}.ds-btn-ghost:focus-visible{outline:2px solid var(--accent,#1a6bae);outline-offset:2px}"
+    },
+    {
+      "name": "Charted Route",
+      "kind": "nav",
+      "refersTo": "route-stop-link",
+      "description": "Signature rail route: dashed course line, stop dots, teal fill and a drawn teal segment on completion, lifted active stop.",
+      "html": "<ol class=\"ds-route\"><li class=\"ds-stop\" data-done><a class=\"ds-stop-link\" href=\"#\"><span class=\"ds-dot\"><svg width=\"9\" height=\"9\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><span class=\"ds-num\">01</span><span>ทำไมต้อง Docker</span></a></li><li class=\"ds-stop\" data-done><a class=\"ds-stop-link\" href=\"#\"><span class=\"ds-dot\"><svg width=\"9\" height=\"9\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><span class=\"ds-num\">02</span><span>Container vs Virtual Machine</span></a></li><li class=\"ds-stop\"><a class=\"ds-stop-link ds-active\" href=\"#\"><span class=\"ds-dot\"></span><span class=\"ds-num\">03</span><span>Docker Architecture</span></a></li><li class=\"ds-stop\"><a class=\"ds-stop-link\" href=\"#\"><span class=\"ds-dot\"></span><span class=\"ds-num\">04</span><span>ติดตั้ง Docker Desktop</span></a></li></ol>",
+      "css": ".ds-route{list-style:none;margin:0;padding:12px;width:280px;background:var(--rail,#e8f1f7);font-family:var(--font-body,'Anuphan',system-ui,sans-serif)}.ds-stop{position:relative}.ds-stop::before,.ds-stop::after{content:'';position:absolute;left:21px;top:27px;bottom:-13px;width:2px}.ds-stop::before{background:repeating-linear-gradient(180deg,var(--line,#cfdee8) 0 4px,transparent 4px 8px)}.ds-stop::after{background:var(--teal,#16756b);transform:scaleY(0);transform-origin:top;transition:transform .7s cubic-bezier(.16,1,.3,1) .15s}.ds-stop[data-done]::after{transform:scaleY(1)}.ds-stop:last-child::before,.ds-stop:last-child::after{display:none}.ds-stop-link{position:relative;z-index:1;display:grid;grid-template-columns:24px 22px 1fr;gap:6px;align-items:start;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--ink-2,#355366);font-size:14.5px;line-height:1.5}.ds-stop-link:hover{color:var(--ink,#0e2a3b);background:color-mix(in oklab,var(--accent-soft,#dcebf7) 55%,transparent)}.ds-stop-link:focus-visible{outline:2px solid var(--accent,#1a6bae);outline-offset:2px}.ds-stop-link.ds-active{color:var(--ink,#0e2a3b);background:var(--bg-raised,#fff);box-shadow:0 1px 2px rgb(14 42 59/.06),0 2px 8px rgb(14 42 59/.05)}.ds-dot{margin:4px 0 0 5px;width:14px;height:14px;border-radius:50%;border:2px solid var(--accent-line,#a9cbe6);background:var(--rail,#e8f1f7);display:grid;place-items:center;color:transparent;transition:background-color .35s cubic-bezier(.16,1,.3,1),border-color .35s cubic-bezier(.16,1,.3,1)}.ds-active .ds-dot{border-color:var(--accent,#1a6bae);background:var(--accent,#1a6bae);box-shadow:0 0 0 4px color-mix(in oklab,var(--accent,#1a6bae) 22%,transparent)}.ds-stop[data-done] .ds-dot{border-color:var(--teal,#16756b);background:var(--teal,#16756b);color:var(--bg-raised,#fff)}.ds-num{font-weight:500;font-variant-numeric:tabular-nums;font-size:13px;color:var(--ink-3,#587083);padding-top:2px}.ds-active .ds-num{color:var(--accent,#1a6bae)}"
+    },
+    {
+      "name": "Callout (warn)",
+      "kind": "card",
+      "refersTo": "callout",
+      "description": "Tinted ground plus a full hairline; hue on the icon tile and title. Never a thick side border.",
+      "html": "<aside class=\"ds-callout ds-callout-warn\"><div class=\"ds-callout-mark\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg></div><div><p class=\"ds-callout-title\">ระวังตรงนี้</p><p class=\"ds-callout-text\">อย่าใส่รหัสผ่านลงใน Dockerfile โดยตรง</p></div></aside>",
+      "css": ".ds-callout{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:16px 20px 16px 16px;border-radius:16px;border:1px solid var(--line,#cfdee8);background:var(--bg-raised,#fff);font-family:var(--font-body,'Anuphan',system-ui,sans-serif);font-size:16px;line-height:1.75;color:var(--ink,#0e2a3b)}.ds-callout-mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center}.ds-callout-title{margin:4px 0 2px;font-family:var(--font-head,'Mitr',sans-serif);font-weight:500;font-size:15.5px}.ds-callout-text{margin:0}.ds-callout-warn{background:color-mix(in oklab,var(--coral-soft,#fbe8e1) 65%,var(--bg-raised,#fff));border-color:color-mix(in oklab,var(--coral,#a63c21) 35%,var(--line,#cfdee8))}.ds-callout-warn .ds-callout-mark{background:var(--coral-soft,#fbe8e1);color:var(--coral,#a63c21)}.ds-callout-warn .ds-callout-title{color:var(--coral,#a63c21)}"
+    },
+    {
+      "name": "Quiz Choice",
+      "kind": "input",
+      "refersTo": "quiz-choice",
+      "description": "Radio choice row with a letter tile; teal-tinted when right, coral-tinted when wrong.",
+      "html": "<div class=\"ds-choices\"><label class=\"ds-choice\"><input type=\"radio\" name=\"q\"><span class=\"ds-letter\">ก</span><span>image คือ container ที่กำลังรัน</span></label><label class=\"ds-choice ds-right\"><input type=\"radio\" name=\"q\" checked><span class=\"ds-letter\">ข</span><span>image คือแม่แบบสำหรับสร้าง container</span></label></div>",
+      "css": ".ds-choices{display:grid;gap:8px;font-family:var(--font-body,'Anuphan',system-ui,sans-serif)}.ds-choice{position:relative;display:flex;align-items:flex-start;gap:12px;padding:11px 14px;border-radius:10px;border:1px solid var(--line,#cfdee8);background:var(--bg-raised,#fff);color:var(--ink,#0e2a3b);cursor:pointer;line-height:1.6;transition:border-color .15s ease,background-color .15s ease}.ds-choice:hover{border-color:var(--accent-line,#a9cbe6)}.ds-choice input{position:absolute;opacity:0;pointer-events:none}.ds-choice:has(input:focus-visible){outline:2px solid var(--accent,#1a6bae);outline-offset:2px}.ds-letter{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--bg-sunk,#eaf2f7);color:var(--ink-2,#355366);font-family:var(--font-head,'Mitr',sans-serif);font-size:14px}.ds-right{border-color:color-mix(in oklab,var(--teal,#16756b) 55%,var(--line,#cfdee8));background:color-mix(in oklab,var(--teal-soft,#dcf1ec) 70%,var(--bg-raised,#fff))}.ds-right .ds-letter{background:transparent;color:var(--teal,#16756b)}"
+    },
+    {
+      "name": "Code Block",
+      "kind": "card",
+      "refersTo": "code-block",
+      "description": "Themed code with a mono filename bar and a ghost copy button.",
+      "html": "<div class=\"ds-code\"><div class=\"ds-code-head\"><span class=\"ds-code-title\">Dockerfile</span><button class=\"ds-copy\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg>คัดลอก</button></div><pre class=\"ds-code-body\"><code><span class=\"ds-kw\">FROM</span> node:20-alpine\n<span class=\"ds-kw\">WORKDIR</span> /app</code></pre></div>",
+      "css": ".ds-code{border-radius:16px;border:1px solid var(--line,#cfdee8);background:var(--code-bg,#eef4f8);overflow:hidden}.ds-code-head{display:flex;align-items:center;gap:8px;padding:7px 8px 7px 14px;background:var(--code-head,#e2ecf3);border-bottom:1px solid var(--line,#cfdee8);color:var(--ink-2,#355366);font-size:13px}.ds-code-title{flex:1;font-family:var(--font-mono,'JetBrains Mono',monospace);font-size:12.5px}.ds-copy{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:7px;border:1px solid transparent;background:transparent;color:var(--ink-2,#355366);font:inherit;font-size:12.5px;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}.ds-copy:hover{background:var(--bg-raised,#fff);border-color:var(--line,#cfdee8);color:var(--ink,#0e2a3b)}.ds-copy:focus-visible{outline:2px solid var(--accent,#1a6bae);outline-offset:2px}.ds-code-body{margin:0;padding:16px 18px;font-family:var(--font-mono,'JetBrains Mono',monospace);font-size:14px;line-height:1.7;color:var(--code-ink,#16364a)}.ds-kw{color:var(--tok-keyword,#1a5fa3)}"
+    },
+    {
+      "name": "Module Header",
+      "kind": "custom",
+      "refersTo": "module-number",
+      "description": "Number tile, Mitr headline, lead, and the harbour-blue wavy contour sitting on the hairline base.",
+      "html": "<header class=\"ds-mod-head\"><h1><span class=\"ds-mod-num\">03</span>Docker Architecture</h1><p class=\"ds-lead\">รู้จักตัวละครหลัก: Client, Daemon, Image, Container และ Registry</p></header>",
+      "css": ".ds-mod-head{position:relative;padding-bottom:28px;border-bottom:1px solid var(--line,#cfdee8)}.ds-mod-head::after{content:'';position:absolute;left:0;bottom:-5px;width:120px;height:10px;background:var(--accent,#1a6bae);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10'%3E%3Cpath d='M0 5 Q6 0 12 5 T24 5' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E\") repeat-x center/24px 10px;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10'%3E%3Cpath d='M0 5 Q6 0 12 5 T24 5' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E\") repeat-x center/24px 10px}.ds-mod-head h1{display:flex;align-items:flex-start;gap:16px;margin:0;font-family:var(--font-head,'Mitr',sans-serif);font-weight:500;font-size:40px;line-height:1.3;letter-spacing:-.01em;color:var(--ink,#0e2a3b)}.ds-mod-num{flex:none;display:inline-grid;place-items:center;min-width:56px;height:56px;padding:0 10px;margin-top:2px;border-radius:16px;background:var(--accent,#1a6bae);color:var(--accent-ink,#fff);font-family:var(--font-body,'Anuphan',sans-serif);font-weight:500;font-variant-numeric:tabular-nums;font-size:23px;box-shadow:0 6px 16px color-mix(in oklab,var(--accent,#1a6bae) 28%,transparent)}.ds-lead{margin:18px 0 0;font-family:var(--font-body,'Anuphan',sans-serif);font-size:19px;line-height:1.75;color:var(--ink-2,#355366)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Charted Voyage",
+    "overview": "The course is a passage through a harbour, drawn on a nautical chart. Light mode is chart paper tinted toward the sea, ink is deep-sea navy, and the one working colour is harbour blue. Dark mode is the same chart at night: night-harbour navy with lamp-blue. Everything that marks progress (the route, the stops, the voyage bar, the completion bar) speaks in sea-glass teal, so \"done\" has one colour everywhere.\n\nThe page is a calm reading column (70ch) beside a rail that is not a file tree but a charted route: a dashed course line with stop dots, grouped by part. Density is relaxed because the body is Thai: long line-height, generous space between blocks, hairline borders instead of boxes on boxes. Ornament is cartographic and sparse: wavy depth-contour rules, dashed course lines, a whale mascot that appears on the home hero, as the wordmark mark, and as the face of the tip callout.\n\nDepth is soft and ambient, never structural. Surfaces sit on the paper as raised white sheets with hairline contours; a soft shadow appears only on the active stop, hovered chart rows, the theme knob, and the open mobile rail.",
+    "keyCharacteristics": [
+      "Charted route as the signature: dashed course line, stop dots that fill teal, a teal segment that draws downward on completion.",
+      "One working accent (harbour blue) plus semantic teal (done/right), coral (warning/wrong), amber (sun, property tokens).",
+      "Mitr for headings, Anuphan for body and all numerals (tabular), JetBrains Mono for code only.",
+      "Hairline borders, tinted grounds, 10-16px rounded corners, pill buttons.",
+      "Wavy contour rule as the section divider.",
+      "Full light/dark parity through CSS custom properties; every diagram colour comes from the same tokens.",
+      "Lucide line icons only; no emoji."
+    ],
+    "rules": [
+      {
+        "name": "The Teal Means Done Rule",
+        "body": "Sea-glass teal is spent only on completion and correctness. Anything that is not \"finished\" or \"right\" never wears it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Pair Rule",
+        "body": "Every semantic hue appears as a soft ground plus a hairline mixed from the hue (about 35% hue into the line colour), with the full-strength hue reserved for the icon tile and title text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Anuphan Numerals Rule",
+        "body": "Every number (module tile, stop number, progress \"3/18\", table data) is Anuphan with tabular figures. Mitr never sets digits on their own; mono never sets anything but code.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Shouting Rule",
+        "body": "No uppercase, no tracked-out caps. Letter-spacing is only tightened on the two largest headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lifted By State Rule",
+        "body": "Cards and callouts rest flat with a hairline; shadow is reserved for active, hovered, or opened surfaces and the two primary blue objects.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do draw progress as the route: dashed course line, stop dots, teal fill and a teal segment drawn downward.",
+      "Do separate major sections with the wavy contour rule (24 x 10 wave tile), in harbour blue under the module title and in blue-line across the quiz.",
+      "Do set every numeral in Anuphan with tabular figures.",
+      "Do give callouts a tinted ground plus a full hairline in the mixed hue, with the hue on the icon tile and title.",
+      "Do source every colour, including diagram fills and syntax tokens, from the theme custom properties so light and dark stay in parity.",
+      "Do use Lucide line icons at 15-18px, inheriting colour.",
+      "Do keep body text at 17px / 1.8 in a 70ch column for Thai readability."
+    ],
+    "donts": [
+      "Don't use a thick coloured side border on callouts or cards.",
+      "Don't use teal for anything that is not completion or correctness.",
+      "Don't use emoji or glyph icons; icons are Lucide SVG only.",
+      "Don't set code-style mono anywhere but code, file trees and filenames.",
+      "Don't add uppercase tracked labels or kicker lines above headings.",
+      "Don't replace the route rail with a plain grey file-tree sidebar.",
+      "Don't put hard offset shadows on anything; depth is soft and ambient."
+    ]
+  }
+}
