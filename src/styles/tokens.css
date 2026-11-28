@@ -1,0 +1,114 @@
+/* ------------------------------------------------------------------
+   Nautical chart palette
+   Light: chart paper tinted to sea. Dark: night harbour.
+------------------------------------------------------------------- */
+:root {
+  --font-head: 'Mitr', 'Anuphan', system-ui, sans-serif;
+  --font-body: 'Anuphan', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  --radius-s: 6px;
+  --radius: 10px;
+  --radius-l: 16px;
+
+  --rail-w: 296px;
+  --toc-w: 220px;
+  --topbar-h: 60px;
+  --measure: 70ch;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f9fb;
+  --bg-raised: #ffffff;
+  --bg-sunk: #eaf2f7;
+  --rail: #e8f1f7;
+
+  --ink: #0e2a3b;
+  --ink-2: #355366;
+  --ink-3: #587083;
+
+  --line: #cfdee8;
+  --line-soft: #e0eaf1;
+
+  --accent: #1a6bae;
+  --accent-hover: #155a94;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcebf7;
+  --accent-line: #a9cbe6;
+
+  --coral: #a63c21;
+  --coral-soft: #fbe8e1;
+  --teal: #16756b;
+  --teal-soft: #dcf1ec;
+  --sun: #8a5a00;
+  --sun-soft: #fdf0d5;
+
+  --whale: #2f86c8;
+  --whale-belly: #d8ecfa;
+  --whale-shade: #1f6aa5;
+
+  --shadow-1: 0 1px 2px rgb(14 42 59 / 0.06), 0 2px 8px rgb(14 42 59 / 0.05);
+  --shadow-2: 0 4px 12px rgb(14 42 59 / 0.08), 0 12px 32px rgb(14 42 59 / 0.08);
+
+  /* code */
+  --code-bg: #eef4f8;
+  --code-head: #e2ecf3;
+  --code-ink: #16364a;
+  --tok-comment: #4f6676;
+  --tok-keyword: #1a5fa3;
+  --tok-string: #11735f;
+  --tok-number: #a34a1e;
+  --tok-func: #7a3ea8;
+  --tok-punct: #46606f;
+  --tok-prop: #8a5a00;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0a1620;
+  --bg-raised: #0f1f2b;
+  --bg-sunk: #08121a;
+  --rail: #0c1a25;
+
+  --ink: #dce8f0;
+  --ink-2: #a8bccb;
+  --ink-3: #8199aa;
+
+  --line: #1f3546;
+  --line-soft: #172a38;
+
+  --accent: #63b6f2;
+  --accent-hover: #8ccaf6;
+  --accent-ink: #04121c;
+  --accent-soft: #11304a;
+  --accent-line: #24577f;
+
+  --coral: #f2906f;
+  --coral-soft: #3a1d16;
+  --teal: #55c7b8;
+  --teal-soft: #0f302c;
+  --sun: #ebb754;
+  --sun-soft: #33270f;
+
+  --whale: #4aa3e3;
+  --whale-belly: #cfe6f7;
+  --whale-shade: #2b7fbd;
+
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.35), 0 2px 8px rgb(0 0 0 / 0.25);
+  --shadow-2: 0 4px 12px rgb(0 0 0 / 0.35), 0 12px 32px rgb(0 0 0 / 0.35);
+
+  --code-bg: #071119;
+  --code-head: #0d1c27;
+  --code-ink: #d3e3ee;
+  --tok-comment: #6f8a9c;
+  --tok-keyword: #6cbcf5;
+  --tok-string: #7fd6b5;
+  --tok-number: #f3a37f;
+  --tok-func: #c7a2f0;
+  --tok-punct: #93a9b8;
+  --tok-prop: #ebc06e;
+}

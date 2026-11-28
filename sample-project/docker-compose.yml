@@ -1,0 +1,52 @@
+# docker-compose.yml สำหรับ "พัฒนาบนเครื่องตัวเอง" (dev)
+services:
+  web:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "5173:5173"
+    environment:
+      API_URL: http://api:3000
+    volumes:
+      - ./frontend:/app          # bind mount: แก้โค้ดแล้วเห็นผลทันที
+      - /app/node_modules        # กันไม่ให้ node_modules บนเครื่องทับของใน container
+    depends_on:
+      - api
+
+  api:
+    build: ./api
+    command: npm run dev         # override CMD ให้ใช้ node --watch
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: development
+      DB_HOST: db
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+    volumes:
+      - ./api/src:/app/src
+    depends_on:
+      db:
+        condition: service_healthy   # รอให้ Postgres พร้อมจริงๆ ก่อน
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data          # named volume: ข้อมูลไม่หาย
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  db-data:

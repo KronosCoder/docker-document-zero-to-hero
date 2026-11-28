@@ -1,0 +1,151 @@
+/* ------------------------------------------------------------------
+   SVG diagrams
+------------------------------------------------------------------- */
+.dg {
+  font-family: var(--font-body);
+}
+.dg text {
+  dominant-baseline: auto;
+}
+.dg .t-title {
+  font-family: var(--font-head);
+  font-weight: 500;
+  fill: var(--ink);
+}
+.dg .t-sub {
+  fill: var(--ink-2);
+}
+.dg .t-mono {
+  font-family: var(--font-mono);
+  fill: var(--ink);
+}
+.dg .t-label {
+  fill: var(--ink-2);
+  font-weight: 500;
+}
+.dg .t-frame {
+  font-family: var(--font-head);
+  font-weight: 500;
+  fill: var(--accent);
+}
+.dg .t-accent {
+  fill: var(--accent);
+  font-family: var(--font-head);
+  font-weight: 500;
+}
+.dg .t-coral {
+  fill: var(--coral);
+  font-weight: 600;
+}
+.dg .t-teal {
+  fill: var(--teal);
+  font-weight: 600;
+}
+.dg .t-head {
+  font-family: var(--font-head);
+  font-weight: 500;
+  fill: var(--ink);
+}
+
+.dg .box rect {
+  stroke-width: 1.5;
+}
+.dg .box-plain rect {
+  fill: var(--bg-sunk);
+  stroke: var(--line);
+}
+.dg .box-accent rect {
+  fill: var(--accent-soft);
+  stroke: var(--accent-line);
+}
+.dg .box-solid rect {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.dg .box-solid .t-title,
+.dg .box-solid .t-mono,
+.dg .box-solid .t-sub {
+  fill: var(--accent-ink);
+}
+.dg .box-teal rect {
+  fill: var(--teal-soft);
+  stroke: color-mix(in oklab, var(--teal) 50%, var(--line));
+}
+.dg .box-coral rect {
+  fill: var(--coral-soft);
+  stroke: color-mix(in oklab, var(--coral) 50%, var(--line));
+}
+.dg .box-sun rect {
+  fill: var(--sun-soft);
+  stroke: color-mix(in oklab, var(--sun) 45%, var(--line));
+}
+.dg .box-ghost rect {
+  fill: var(--bg-raised);
+  stroke: var(--line);
+  stroke-dasharray: 5 4;
+}
+.dg .box-raised rect {
+  fill: var(--bg-raised);
+  stroke: var(--line);
+}
+
+.dg .frame rect {
+  fill: none;
+  stroke-width: 1.5;
+}
+.dg .frame-accent rect {
+  stroke: var(--accent-line);
+  fill: color-mix(in oklab, var(--accent-soft) 30%, transparent);
+}
+.dg .frame-plain rect {
+  stroke: var(--line);
+  stroke-dasharray: 6 5;
+}
+.dg .frame-teal rect {
+  stroke: color-mix(in oklab, var(--teal) 45%, var(--line));
+  fill: color-mix(in oklab, var(--teal-soft) 35%, transparent);
+}
+.dg .frame-teal .t-frame {
+  fill: var(--teal);
+}
+
+.dg .arrow path {
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dg .arrow-ink path {
+  stroke: var(--ink-3);
+}
+.dg .arrow-accent path {
+  stroke: var(--accent);
+}
+.dg .arrow-teal path {
+  stroke: var(--teal);
+}
+.dg .arrow-coral path {
+  stroke: var(--coral);
+}
+.dg .mk-ink {
+  fill: var(--ink-3);
+}
+.dg .mk-accent {
+  fill: var(--accent);
+}
+.dg .mk-teal {
+  fill: var(--teal);
+}
+.dg .mk-coral {
+  fill: var(--coral);
+}
+
+.dg .line {
+  stroke: var(--line);
+  stroke-width: 1.5;
+  fill: none;
+}
+.dg .wave {
+  stroke: var(--accent-line);
+  stroke-width: 1.5;
+  fill: none;
+}

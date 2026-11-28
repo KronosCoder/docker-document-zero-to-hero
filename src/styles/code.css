@@ -1,0 +1,137 @@
+/* ------------------------------------------------------------------
+   Code blocks: themed via CSS vars, tokens from Prism class names
+------------------------------------------------------------------- */
+.code {
+  position: relative;
+  margin: 1.4em 0;
+  border-radius: var(--radius-l);
+  border: 1px solid var(--line);
+  background: var(--code-bg);
+  overflow: hidden;
+}
+
+.code-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px 7px 14px;
+  background: var(--code-head);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.code-title {
+  flex: 1;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.copy:hover {
+  background: var(--bg-raised);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.copy-float {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 6px;
+  background: var(--code-head);
+  opacity: 0;
+}
+.code:hover .copy-float,
+.copy-float:focus-visible {
+  opacity: 1;
+}
+
+.code-body {
+  margin: 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--code-ink);
+  background: transparent;
+  tab-size: 2;
+}
+.code-body code {
+  font-family: var(--font-mono);
+}
+
+.code-output {
+  background: var(--bg-sunk);
+  border-style: dashed;
+}
+.code-output .code-head {
+  background: transparent;
+  border-bottom-style: dashed;
+}
+.code-output .code-body {
+  color: var(--ink-2);
+  font-size: 13.5px;
+}
+
+/* Prism tokens */
+.code .token.comment,
+.code .token.prolog,
+.code .token.doctype {
+  color: var(--tok-comment);
+  font-style: italic;
+}
+.code .token.keyword,
+.code .token.selector,
+.code .token.builtin,
+.code .token.important,
+.code .token.atrule {
+  color: var(--tok-keyword);
+}
+.code .token.string,
+.code .token.attr-value,
+.code .token.char,
+.code .token.regex {
+  color: var(--tok-string);
+}
+.code .token.number,
+.code .token.boolean,
+.code .token.constant,
+.code .token.variable {
+  color: var(--tok-number);
+}
+.code .token.function,
+.code .token.class-name {
+  color: var(--tok-func);
+}
+.code .token.punctuation,
+.code .token.operator {
+  color: var(--tok-punct);
+}
+.code .token.property,
+.code .token.key,
+.code .token.attr-name,
+.code .token.tag,
+.code .token.parameter {
+  color: var(--tok-prop);
+}
+.code .token.shebang,
+.code .token.important {
+  font-weight: 600;
+}

@@ -1,0 +1,43 @@
+# docker-compose.prod.yml สำหรับ "รันบน VPS" (production)
+# ใช้ image ที่ build เสร็จแล้วจาก registry ไม่ build บน server
+services:
+  web:
+    image: ${IMAGE_PREFIX}-web:${IMAGE_TAG}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"   # เปิดให้เฉพาะ Nginx บน host เข้าถึง
+    depends_on:
+      api:
+        condition: service_healthy
+
+  api:
+    image: ${IMAGE_PREFIX}-api:${IMAGE_TAG}
+    restart: unless-stopped
+    environment:
+      DB_HOST: db
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+    depends_on:
+      db:
+        condition: service_healthy
+    # ไม่มี ports: API เข้าได้จากใน network ของ compose เท่านั้น
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  db-data:

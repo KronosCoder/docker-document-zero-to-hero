@@ -1,0 +1,14 @@
+# Dockerfile สำหรับตอนพัฒนา (dev) — มี hot reload
+FROM node:24-alpine
+
+WORKDIR /app
+
+# copy แค่ไฟล์ package ก่อน เพื่อใช้ layer cache
+COPY package*.json ./
+RUN npm install
+
+# copy source code ที่เหลือ
+COPY . .
+
+EXPOSE 5173
+CMD ["npm", "run", "dev"]
