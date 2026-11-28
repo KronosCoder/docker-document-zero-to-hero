@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="เรียน Docker ตั้งแต่ศูนย์จน Deploy โปรเจกต์ React จริงขึ้น Production" />
+    <link rel="icon" type="image/svg+xml" href="/docker-document-zero-to-hero/favicon.svg" />
+    <title>Docker Zero to Hero</title>
+    <script>
+      // ตั้ง theme ก่อน render เพื่อไม่ให้หน้าจอกระพริบ
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('dzh-theme')
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/docker-document-zero-to-hero/assets/index-B7KtONp4.js"></script>
+    <link rel="stylesheet" crossorigin href="/docker-document-zero-to-hero/assets/index-D457_eEU.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
